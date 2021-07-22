@@ -12,3 +12,6 @@ This is a list of resources for Computer Engineering Educators.  If you would li
 # Good Emulators for Processors
 * MARs - [MIPs Emulator](https://courses.missouristate.edu/KenVollmar/MARS/)
 * RARs - [RISC-V Emulator based off of MARs](https://github.com/TheThirdOne/rars)
+
+# Create and Simulate Circuits
+* Tinkercad for circuit simulation - [TinkerCAD](https://www.tinkercad.com/)
