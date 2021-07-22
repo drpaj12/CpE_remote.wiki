@@ -9,5 +9,6 @@ This is a list of resources for Computer Engineering Educators.  If you would li
 # Auto Graders 
 * For Jupiter Notebooks - [ngrader source code](https://github.com/jupyter/nbgrader) - [ngrader documentation](http://nbgrader.readthedocs.io/en/stable/)
 
-# Free Tools
-* 
+# Good Emulators for Processors
+* MARs - [MIPs Emulator](https://courses.missouristate.edu/KenVollmar/MARS/)
+* RARs - [RISC-V Emulator based off of MARs](https://github.com/TheThirdOne/rars)
