@@ -1,8 +1,13 @@
+This is a list of resources for Computer Engineering Educators.  If you would like something added to the list please email me [Dr. Jamieson](http://www.drpeterjamieson.com/contact.html)
+
 # Scripts to generate C code
 * [This repository](https://github.com/drpaj12/CpE_remote)
 
 # Scripts to generate personalized assessments
 * [This repository](https://github.com/drpaj12/CpE_remote)
+
+# Auto Graders 
+* For Jupiter Notebooks - [ngrader source code](https://github.com/jupyter/nbgrader) - [ngrader documentation](http://nbgrader.readthedocs.io/en/stable/)
 
 # Free Tools
 * 
